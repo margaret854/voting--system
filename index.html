@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Community Voting Machine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen" class="welcome">
+        <h1>🗳️ Community Voting Machine</h1>
+        <p>Fast • Fair • Accessible</p>
+        <button id="startVoting" class="startBtn">Start Voting</button>
+        <button id="switchTheme" class="themeBtn">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Voting Section -->
+    <div id="votingSection" class="hidden container">
+        <header>
+            <h1>Vote for Your Leader</h1>
+        </header>
+
+        <section class="importance">
+            <h2>🌍 Why This Voting Machine Matters</h2>
+            <p>
+                This machine is designed for local communities, even without internet. 
+                It enhances trust, transparency, and speed while encouraging participation 
+                in community decisions.
+            </p>
+        </section>
+
+        <section class="vote-section">
+            <h2>Select Your Candidate</h2>
+            <div class="cards">
+
+                <div class="candidate-card" data-candidate="Candidate A">
+                    <img src="https://images.ctfassets.net/l7h59hfnlxjx/T8RS7VpfZIIxM49BXCoWI/21cbbd3ea8c22e7a1af28cec8c67fd46/Leaders-Africa.jpeg?q=75&w=3000&fm=webp" class="cand-img">
+                    <h3>Candidate A</h3>
+                    <p>Growth & Leadership</p>
+                    <button class="voteBtn">Vote</button>
+                </div>
+
+                <div class="candidate-card" data-candidate="Candidate B">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEC0GH3mJH1c_x60_V0tqsrt6eMOZoifLLQ&s">
+                    <h3>Candidate B</h3>
+                    <p>Youth Empowerment</p>
+                    <button class="voteBtn">Vote</button>
+                </div>
+
+                <div class="candidate-card" data-candidate="Candidate C">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8VOMYArINNhIb0uGytMt1QF89q8oh2tttIg&s" class="cand-img">
+                    <h3>Candidate C</h3>
+                    <p>Unity & Peace</p>
+                    <button class="voteBtn">Vote</button>
+                </div>
+
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="admin-controls">
+            <button id="adminLogin" class="resultsBtn">Admin Panel</button>
+        </section>
+    </div>
+
+    <!-- Admin PIN Popup -->
+    <div id="pinPopup" class="popup hidden">
+        <div class="popup-box">
+            <h2>Enter Admin PIN</h2>
+            <input type="password" id="adminPin" placeholder="Enter PIN">
+            <button id="submitPin">Submit</button>
+            <button id="closePin">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Results Box -->
+    <div id="resultsBox" class="results hidden">
+        <h2>📊 Voting Results</h2>
+
+        <div class="result-line">Candidate A: <span id="resA">0</span></div>
+        <div class="result-line">Candidate B: <span id="resB">0</span></div>
+        <div class="result-line">Candidate C: <span id="resC">0</span></div>
+
+        <canvas id="chartCanvas" width="400" height="250"></canvas>
+
+        <button id="printResults" class="printBtn">🖨 Print Results</button>
+        <button id="resetVotes" class="resetBtn">Reset Votes</button>
+        <button id="closeResults" class="closeBtn">Close</button>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
